@@ -311,9 +311,9 @@ body.no-3d .hero {
 
 .shot__caption p {
   margin: 0.9rem 0 0;
-  max-width: 27ch;
-  font-size: clamp(0.98rem, 1.5vw, 1.1rem);
-  line-height: 1.85;
+  max-width: 26ch;
+  font-size: clamp(1.06rem, 1.75vw, 1.3rem);
+  line-height: 1.75;
   color: var(--cream-dim);
 }
 

@@ -16,7 +16,7 @@ js/scene.js           cảnh 3D: cây thông bằng hạt sáng, tuyết, sao
 js/main.js            reveal khi cuộn, parallax, nghiêng 3D theo con trỏ
 assets/photos/        ảnh (hero.jpg + 01.jpg … 08.jpg)
 assets/vendor/        three.min.js (r159, bản UMD — để mở file:// cũng chạy)
-assets/og-cover.jpg   ảnh preview khi share link (cắt từ 05.jpg)
+assets/og-cover.jpg   ảnh preview khi share link (cắt từ 03.jpg)
 CNAME                 noel-cho-huyen.sylitas.com
 ```
 
@@ -46,14 +46,14 @@ Thả ảnh vào `assets/photos/` rồi trỏ `src` cho đúng. Ảnh đang đ�
 | File trong repo | Ảnh gốc | Nội dung |
 |---|---|---|
 | hero.jpg | 050 | dải ảnh full-bleed ngay trước lá thư |
-| 01.jpg | 001 | ôm từ phía sau |
-| 02.jpg | 039 | vương miện, mắt nhắm |
-| 03.jpg | 024 | chân dung em cười |
-| 04.jpg | 043 | giơ tay V, nền caro |
-| 05.jpg | 030 | hôn lên thái dương |
-| 06.jpg | 053 | em làm mặt hài |
-| 07.jpg | 047 | em đặt tay lên má anh |
-| 08.jpg | 057 | em cười, anh gục vào vai |
+| 01.jpg | 013 | Match chưa này!!! |
+| 02.jpg | 032 | Giờ đã match nhao chưaaaa ???? |
+| 03.jpg | 017 | Luôn chống lưng cho vợ |
+| 04.jpg | 024 | Giữ mãi nụ cười này vợ nhé <3 |
+| 05.jpg | 037 | Ngon điên 🤤 |
+| 06.jpg | 040 | Mãi là công chúa của anh nhé 👑 |
+| 07.jpg | 049 | Xinh điên !!!!!! |
+| 08.jpg | 057 | Giúp anh làm điểm tựa để đi tiếp trên chạng đường tương lai nhé ❤️‍🔥 |
 
 Resize lại nếu thay ảnh nặng:
 
